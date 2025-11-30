@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Models and processed data
+models/*.pkl
+models/*.csv
+outputs/*.csv
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.venv
+
+# Large data files (keep structure but not the large CSVs)
+# Uncomment these if you don't want to commit large datasets
+# *.csv
+# !sample_*.csv
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
